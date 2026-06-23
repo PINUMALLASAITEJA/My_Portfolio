@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Pinumalla Sai Teja, a Java Full Stack Developer and final year B.Tech CSE AI & ML student.">
+    <meta name="keywords" content="Pinumalla Sai Teja, Java Full Stack Developer, Flask, Spring Boot, Portfolio, AI ML Student">
+    <meta name="author" content="Pinumalla Sai Teja">
+    <title>Sai Teja Pinumalla| AspiringBackend Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar" aria-label="Primary navigation">
+            <a class="brand" href="#home">Sai Teja Pinumalla</a>
+            <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#education">Education</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#certifications">Certifications</a>
+                <a href="#research">Research</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero section">
+            <div class="container hero-grid">
+                <article class="profile-card">
+                    <div class="profile-image-wrap">
+                        <img src="{{ url_for('static', filename='images/profile.jpg') }}" alt="Profile photo of Pinumalla Sai Teja" class="profile-image">
+                    </div>
+                    <div class="profile-content">
+                        <p class="eyebrow">Portfolio</p>
+                        <h1>Sai Teja Pinumalla</h1>
+                        <h2>Aspiring Backend Developer</h2>
+                        <p class="tagline">Building secure, scalable, and user-focused applications across Java, Spring Boot, Flask, and modern web technologies.</p>
+                        <div class="hero-actions">
+                            <a class="btn btn-primary" href="https://drive.google.com/file/d/17FfxdHuucJT5vwoxa83LGDkyC50sHbUS/view?usp=sharing" target="_blank" rel="noopener" aria-label="Open resume">Resume</a>
+                            <a class="btn btn-secondary" href="https://github.com/PINUMALLASAITEJA" target="_blank" rel="noopener">GitHub</a>
+                            <a class="btn btn-secondary" href="https://www.linkedin.com/in/sai-teja-pinumalla/" target="_blank" rel="noopener">LinkedIn</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <section id="education" class="section">
+
+    <div class="container">
+
+        <div class="section-heading centered">
+            <h2 class="section-title">Education</h2>
+        </div>
+
+        <div class="education-timeline">
+
+            <div class="timeline-item">
+
+                <div class="timeline-dot"></div>
+
+                <div class="content-card timeline-card">
+                    <span class="timeline-year">2024 – 2027</span>
+
+                    <h3>Bachelor of Technology (B.Tech)</h3>
+
+                    <p>
+                        Computer Science & Engineering (AI & ML)
+                    </p>
+
+                    <p>
+                        ACE Engineering College, Hyderabad
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="timeline-item">
+
+                <div class="timeline-dot"></div>
+
+                <div class="content-card timeline-card">
+                    <span class="timeline-year">2021 – 2024</span>
+
+                    <h3>Diploma in Computer Science Engineering</h3>
+
+                    <p>
+                        Ellenki College of Engineering &
+                        Technology, Hyderabad
+                    </p>
+
+                    <p>
+                        CGPA: 8.2
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="timeline-item">
+
+                <div class="timeline-dot"></div>
+
+                <div class="content-card timeline-card">
+                    <span class="timeline-year">2020 – 2021</span>
+
+                    <h3>Secondary School Certificate (SSC)</h3>
+
+                    <p>
+                        Vagdevi Vidyalayam
+                    </p>
+
+                    <p>
+                        CGPA: 10.0
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+        <section id="about" class="section">
+            <div class="container about-layout">
+                <div class="section-heading centered">
+                    <h2 class="section-title">About</h2>
+                    <p class="section-subtitle">Building secure backend systems with Java, Python, and production-ready architecture.</p>
+                </div>
+                <div class="content-card about-card">
+                    <p>I am a Computer Science undergraduate specializing in Artificial Intelligence and Machine Learning at ACE Engineering College, Hyderabad, with hands-on experience building secure, production-deployed backend systems using Java and Python.</p>
+                    <p>I specialize in designing RESTful APIs, implementing JWT-based authentication and RBAC, and architecting database solutions across MongoDB and PostgreSQL. I have delivered two end-to-end systems: IntegrityShield, a real-time role-based student activity monitoring platform built with Spring Boot and PostgreSQL, and RailMate, a complete railway booking backend with 8+ secured REST APIs integrated with a React frontend, both live and functional.</p>
+                    <p>I am passionate about writing clean, maintainable code and building backend systems that solve real problems and hold up in production. Beyond code, I bring CCNA networking knowledge and a disciplined approach to debugging, documentation, and system design in everything I build.</p>
+                    <p><strong>Core Stack and Expertise:</strong> Java | Spring Boot | Python | FastAPI | REST APIs | JWT | RBAC | MongoDB | PostgreSQL | Git</p>
+                    <p><strong>If you're hiring for Java, backend, or software engineering roles, reach out directly:</strong> <a href="mailto:pinumallasaiteja1@gmail.com">pinumallasaiteja1@gmail.com</a></p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-tight" aria-label="Coding profiles">
+            <div class="container coding-layout">
+                <div class="section-heading centered">
+                    <h2 class="section-title">Coding Profiles</h2>
+                </div>
+                <div class="coding-grid">
+                    <article class="coding-card">
+                        <div>
+                            <span class="coding-icon" aria-hidden="true">LC</span>
+                            <h3>LeetCode</h3>
+                            <p>Data structures, algorithms, and problem-solving practice.</p>
+                        </div>
+                        <a class="btn btn-small" href="https://leetcode.com/u/PINUMALLA_SAITEJA/" target="_blank" rel="noopener">View Profile</a>
+                    </article>
+                    <article class="coding-card">
+                        <div>
+                            <span class="coding-icon" aria-hidden="true">CC</span>
+                            <h3>CodeChef</h3>
+                            <p>Competitive programming practice and coding contests.</p>
+                        </div>
+                        <a class="btn btn-small" href="https://www.codechef.com/users/saiteja_2114" target="_blank" rel="noopener">View Profile</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="section">
+            <div class="container">
+                <div class="section-heading centered">
+                    <h2 class="section-title">Skills</h2>
+                </div>
+                <div class="skills-grid">
+                    <article class="content-card skill-card">
+                        <h3>Languages</h3>
+                        <div class="badge-list">
+                            <span>Java</span>
+                            <span>SQL</span>
+                            <span>Python</span>
+                        </div>
+                    </article>
+                    <article class="content-card skill-card">
+                        <h3>Software Engineering</h3>
+                        <div class="badge-list">
+                            <span>Object-Oriented Programming (OOP)</span>
+                            <span>Data Structures &amp; Algorithms</span>
+                            <span>SOLID Principles</span>
+                            <span>Collections Framework</span>
+                            <span>Exception Handling</span>
+                        </div>
+                    </article>
+                    <article class="content-card skill-card">
+                        <h3>Backend Development</h3>
+                        <div class="badge-list">
+                            <span>Spring Boot</span>
+                            <span>Spring MVC</span>
+                            <span>Spring Data JPA</span>
+                            <span>Spring Security</span>
+                            <span>Hibernate</span>
+                            <span>RESTful APIs</span>
+                            <span>JWT Authentication</span>
+                            <span>RBAC</span>
+                        </div>
+                    </article>
+                    <article class="content-card skill-card">
+                        <h3>Databases</h3>
+                        <div class="badge-list">
+                            <span>PostgreSQL</span>
+                            <span>MongoDB</span>
+                            <span>Relational Database Design</span>
+                            <span>Document Modeling</span>
+                        </div>
+                    </article>
+                    <article class="content-card skill-card">
+                        <h3>Concepts</h3>
+                        <div class="badge-list">
+                            <span>Client-Server Architecture</span>
+                            <span>Authentication &amp; Authorization</span>
+                            <span>API Design</span>
+                            <span>Database Modeling</span>
+                        </div>
+                    </article>
+                    <article class="content-card skill-card">
+                        <h3>Tools</h3>
+                        <div class="badge-list">
+                            <span>Maven</span>
+                            <span>Git</span>
+                            <span>GitHub</span>
+                            <span>Postman</span>
+                            <span>Docker</span>
+                            <span>Eclipse</span>
+                            <span>VS Code</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section">
+            <div class="container">
+                <div class="section-heading centered">
+                    <h2 class="section-title">Projects</h2>
+                </div>
+                <div class="projects-grid">
+                    <article class="project-card featured-project">
+                        <div class="project-header">
+                            <span class="project-icon" aria-hidden="true">&lt;/&gt;</span>
+                            <div>
+                                <span class="project-category">Backend Development</span>
+                                <h3>IntegrityShield – A Role-Based Student Activity Monitoring Platform</h3>
+                            </div>
+                        </div>
+                        <p>IntegrityShield is a full-stack role-based student activity monitoring platform developed to maintain academic integrity during laboratory sessions and online assessments. The system was built using JavaFX for the desktop client, Spring Boot for backend services, PostgreSQL for data storage, and JWT Authentication for secure session management. It enables real-time activity monitoring, violation detection, faculty dashboards, and session-based access control while preserving user privacy through metadata-based monitoring rather than screen capture.</p>
+                        <div class="badge-list compact">
+                            <span>Java</span>
+                            <span>Spring Boot</span>
+                            <span>PostgreSQL</span>
+                            <span>REST APIs</span>
+                            <span>JavaFX</span>
+                            <span>JWT</span>
+                        </div>
+                        <a class="btn btn-small" href="https://github.com/PINUMALLASAITEJA/Integrityshield-backend" target="_blank" rel="noopener">View Project</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="certifications" class="section">
+    <div class="container">
+        <div class="section-heading centered">
+            <h2 class="section-title">Certifications</h2>
+        </div>
+
+        <div class="cert-grid">
+
+            <article class="content-card cert-card">
+
+                <div class="cert-icon">
+                    ☕
+                </div>
+
+                <div class="cert-content">
+
+                    <h3>Learn Java</h3>
+
+                    <p>
+                        <strong>CodeChef</strong> • February 2025
+                    </p>
+
+                    <p>
+                        Completed CodeChef Learn Java certification,
+                        gaining hands-on experience in core Java programming,
+                        object-oriented programming, control structures,
+                        arrays, methods, and problem-solving through
+                        practical coding exercises and projects.
+                    </p>
+
+                    <a class="btn btn-small"
+   href="https://drive.google.com/file/d/1wm9uXvjJ8jcw45VFcjfhIal7jw_ezKXM/view?usp=sharing"
+   target="_blank">
+   View Credential
+</a>
+
+                </div>
+
+            </article>
+
+        </div>
+    </div>
+</section>
+
+        <section id="research" class="section">
+            <div class="container two-column">
+                <div class="section-heading">
+                    <h2 class="section-title">Research & Publications</h2>
+                </div>
+                <article class="content-card research-card publication-card">
+                    <div class="publication-header">
+                        <div>
+                            <span class="publication-badge">Journal Article</span>
+                            <h3>IntegrityShield – A Role-Based Student Activity Monitoring Platform</h3>
+                        </div>
+                    </div>
+                    <div class="publication-details">
+                        <p><strong>Journal:</strong> International Journal of Scientific Research in Engineering and Management (IJSREM)</p>
+                        <p><strong>Publication Date:</strong> April 2026</p>
+                        <p><strong>Volume:</strong> Volume 10</p>
+                        <p><strong>Issue:</strong> Issue 04</p>
+                        <p><strong>Pages:</strong> 1–9</p>
+                        <p><strong>ISSN:</strong> 2582-3930</p>
+                        <p><strong>DOI:</strong> 10.55041/IJSREM60027</p>
+                        <p><strong>Authors:</strong> Pinumalla Sai Teja, Kalluri Jaya Sri Sai, Tekulapally Rajesh, Thotakura Karthik</p>
+                    </div>
+                    <p class="publication-citation"><strong>Citation:</strong> Pinumalla Sai Teja, Kalluri Jaya Sri Sai, Tekulapally Rajesh, Thotakura Karthik, "IntegrityShield – A Role-Based Student Activity Monitoring Platform", International Journal of Scientific Research in Engineering and Management (IJSREM), Vol. 10, Issue 04, April 2026, pp. 1–9, ISSN: 2582-3930.</p>
+                    <div class="publication-actions">
+                        <a class="btn btn-small" href="https://drive.google.com/file/d/1St2o_jz18KapR7oZhWKRq2f8sqOxiLDI/view" target="_blank" rel="noopener">View Paper</a>
+                        <a class="btn btn-small" href="https://doi.org/10.55041/IJSREM60027" target="_blank" rel="noopener">DOI</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="section-heading centered">
+                    <h2 class="section-title">Contact</h2>
+                </div>
+                <div class="contact-grid">
+                    <a class="contact-card" href="mailto:pinumallasaiteja1@gmail.com">
+                        <span>Email</span>
+                        <strong>pinumallasaiteja1@gmail.com</strong>
+                    </a>
+                    <a class="contact-card" href="https://www.linkedin.com/" target="_blank" rel="noopener">
+                        <span>LinkedIn</span>
+                        <strong>linkedin.com/in/pinumalla-sai-teja</strong>
+                    </a>
+                    <a class="contact-card" href="https://github.com/" target="_blank" rel="noopener">
+                        <span>GitHub</span>
+                        <strong>github.com/PinumallaSaiTeja</strong>
+                    </a>
+                    <div class="contact-card">
+                        <span>Location</span>
+                        <strong>Hyderabad, Telangana, India</strong>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p>Sai Teja Pinumalla</p>
+            <p>&copy; 2026 Sai Teja Pinumalla. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+                <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
